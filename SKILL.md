@@ -30,16 +30,16 @@ Pick the tone requested by the user, or infer it from the document type. Default
 | `work-polite` *(default)* | `saya / kita / Anda` (or `tim`), semi-formal, polite, natural office Indonesian | Presentation decks, 1-on-1s with manager/sponsor, work emails |
 | `exec-crisp` | Direct, active, concise, decision-focused | Executive slides, proposals, status or release summaries |
 | `formal-id` | Standard EYD/KBBI without bureaucratic padding (`penulis / kami / tim`) | SOPs, formal company docs, audit reports, academic writing |
-| `casual-team` | `aku / kita / kamu`, warm and consistent, never forced slang | Team chat (Slack/GChat/Telegram), sharing sessions, internal notes |
+| `casual-team` | `aku / kita / kamu`, warm, relaxed lowercase chat typing (keep exact code/API identifiers), never forced slang | Team chat (Slack/GChat/Telegram), sharing sessions, internal notes |
 | `bilingual-tech` | Natural Indonesian + everyday English engineering terms, zero marketing fluff | RFCs, PR descriptions, tech specs, engineering slides |
 
 ## Proposing Communication Styles
 
 When the user asks to propose communication styles (for example, *"propose comm style"*, *"kasih opsi gaya bahasa"*, or *"buat kirim ke tim"*), or when drafting a chat/feedback/review message whose channel or audience is unspecified, offer **2–3 ready-to-send options** instead of guessing one register:
 
-1. **1-on-1 casual chat** (GChat, Slack, or WhatsApp to a teammate): conversational and direct, using plain bullets or short paragraphs without stiff numbering or `**Bold Header:**` stacks.
-2. **Group thread / RFC or PR comment**: scannable and tidy for multiple readers, while still sounding like a real colleague.
-3. **Quick ping**: 2–4 lines highlighting only the main point or risk to start the discussion before dropping full details.
+1. **1-on-1 casual chat** (GChat, Slack, or WhatsApp to a teammate): conversational and direct, relaxed lowercase typing and light punctuation (keep exact code, path, and API identifiers intact), plain bullets or short paragraphs without stiff numbering or `**Bold Header:**` stacks.
+2. **Group thread / RFC or PR comment**: scannable and tidy for multiple readers, while still sounding like a real colleague (natural casing, not overly stiff).
+3. **Quick ping**: 2–4 lines in relaxed lowercase chat style highlighting only the main point or risk to start the discussion before dropping full details.
 
 Keep all facts intact in every option (for quick ping, summarize only the top risks/points without distorting them), apply every rule in Core Rules and the Validation Checklist to each option, and finish with a short one-line check asking which option to use or adjust (for example, `aku/kamu` vs `gue/lo`, shorter, or more English).
 
@@ -50,7 +50,7 @@ Skip multi-option proposals when the user is editing an existing document/slide 
 1. **Strip Indonesian AI-slop and English calques.** Cut cliché openers (*"Di era digital..."*), literal translations (*"secara mulus"*, *"menggarisbawahi"*, *"memanfaatkan"* overuse), and bureaucratic padding (*"dalam rangka"*, *"perlu dicatat bahwa"*, *"secara holistik"*). See [references/id-ai-tells.md](./references/id-ai-tells.md) for the full catalog and exceptions.
 2. **Keep pronouns and slang consistent.** Never mix `gue/lo`, `aku/kamu`, and `saya/Anda` in the same piece. Avoid forced or cringe slang (*"sat-set"*, *"gaspol"*, *"auto cuan"*, *"no debat"*) in work contexts.
 3. **Handle bilingual text pragmatically.** Keep standard office and engineering English terms that Indonesian teams actually use (`ticket`, `PR`, `baseline`, `pilot`, `RBAC`, `review`, `scope`, `handover`, `rollback`) instead of awkward literal translations. Drop empty buzzwords (`seamless`, `game-changer`, `synergy`, `holistic`).
-4. **Clean up AI formatting habits.** Replace em-dash (`—`) overuse with commas, colons, periods, or parentheses. Remove decorative bullet emojis, mechanical `**Bold Header:**` stacks, and forced rule-of-three lists.
+4. **Clean up AI formatting habits.** Replace em-dash (`—`) overuse with commas, colons, periods, or parentheses. Remove decorative bullet emojis, mechanical `**Bold Header:**` stacks, and forced rule-of-three lists. For casual chat (`casual-team`, 1-on-1 chat, quick ping), avoid robotic sentence-case perfection and trailing periods on every bullet; use natural lowercase typing while keeping exact code/API identifiers intact.
 5. **Prefer active voice and varied rhythm.** Name the actor (*"Tim produk mengukur..."* instead of *"Pengukuran dilakukan..."* when active voice is clearer) and mix short, direct lines with longer explanatory sentences.
 6. **Voice calibration (optional).** If the user gives a writing sample, match their sentence length, word choice, and punctuation habits before rewriting.
 
