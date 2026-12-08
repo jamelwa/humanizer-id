@@ -3,10 +3,12 @@ name: humanizer-id
 description: >-
   Edit Indonesian or bilingual (Indonesian + English tech/business) text to
   remove AI writing patterns, stiff translationese, bureaucratic filler, and
-  awkward slang while preserving meaning, facts, and the requested tone. Use
-  when the user asks to humanize Indonesian text, invokes humanizer-id, or says
-  "rapikan bahasa", "biar tidak kaku", "lebih mengalir", or "biar natural" on
-  slides, docs, emails, or chat messages.
+  awkward slang while preserving meaning, facts, and the requested tone. Also
+  propose ready-to-send communication style options (1-on-1 chat, group/RFC
+  comment, quick ping) when drafting team messages. Use when the user asks to
+  humanize Indonesian text, invokes humanizer-id, asks to "propose comm style",
+  or says "rapikan bahasa", "biar tidak kaku", "lebih mengalir", or "biar
+  natural" on slides, docs, emails, or chat messages.
 ---
 
 # Humanizer ID (Indonesian & Bilingual)
@@ -30,6 +32,18 @@ Pick the tone requested by the user, or infer it from the document type. Default
 | `formal-id` | Standard EYD/KBBI without bureaucratic padding (`penulis / kami / tim`) | SOPs, formal company docs, audit reports, academic writing |
 | `casual-team` | `aku / kita / kamu`, warm and consistent, never forced slang | Team chat (Slack/GChat/Telegram), sharing sessions, internal notes |
 | `bilingual-tech` | Natural Indonesian + everyday English engineering terms, zero marketing fluff | RFCs, PR descriptions, tech specs, engineering slides |
+
+## Proposing Communication Styles
+
+When the user asks to propose communication styles (for example, *"propose comm style"*, *"kasih opsi gaya bahasa"*, or *"buat kirim ke tim"*), or when drafting a chat/feedback/review message whose channel or audience is unspecified, offer **2–3 ready-to-send options** instead of guessing one register:
+
+1. **1-on-1 casual chat** (GChat, Slack, or WhatsApp to a teammate): conversational and direct, using plain bullets or short paragraphs without stiff numbering or `**Bold Header:**` stacks.
+2. **Group thread / RFC or PR comment**: scannable and tidy for multiple readers, while still sounding like a real colleague.
+3. **Quick ping**: 2–4 lines highlighting only the main point or risk to start the discussion before dropping full details.
+
+Keep all facts intact in every option (for quick ping, summarize only the top risks/points without distorting them), apply every rule in Core Rules and the Validation Checklist to each option, and finish with a short one-line check asking which option to use or adjust (for example, `aku/kamu` vs `gue/lo`, shorter, or more English).
+
+Skip multi-option proposals when the user is editing an existing document/slide directly or has already specified a single preset and channel.
 
 ## Core Rules
 

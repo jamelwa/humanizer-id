@@ -10,6 +10,10 @@ An agent skill for rewriting Indonesian and bilingual (Indonesian + English tech
 - `casual-team`: warm, consistent (`aku / kita / kamu`) for team chats and internal notes, without cringe slang.
 - `bilingual-tech`: natural Indonesian paired with everyday English engineering terms, minus marketing buzzwords.
 
+## Comm-Style Proposals
+
+When drafting a team chat, review, or feedback message without a fixed channel (or when asked to propose comm styles), the skill offers 2–3 ready-to-send options (1-on-1 casual chat, group thread / RFC comment, and quick ping), each following the same humanizer rules, then lets you pick or tweak pronouns/length.
+
 ## Install
 
 Using the [skills.sh](https://skills.sh/) CLI:
